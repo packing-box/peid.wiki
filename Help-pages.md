@@ -1,5 +1,3 @@
-# PEiD help pages
-
 ## How to write a new signature
 
 Example done on Ubuntu 20.04 for UPX 3.95.
